@@ -1,0 +1,31 @@
+@theme {
+  /* Primary - Blue shades (stronger and cooler) */
+  --color-primary-light: #2563eb; /* brighter blue */
+  --color-primary: #1d4ed8;       /* classic blue */
+  --color-primary-dark: #1e40af;  /* dark blue */
+
+  /* Secondary - Orange shades (warm contrast) */
+  --color-secondary-light: #fbbf24; /* warm gold */
+  --color-secondary: #f59e0b;       /* bright orange */
+  --color-secondary-dark: #b45309;  /* deep orange */
+
+  /* Neutral */
+  --color-neutral-light: #d4d4d4;
+  --color-neutral: #737373;
+  --color-neutral-dark: #404040;
+
+  /* Success */
+  --color-success-light: #86efac;
+  --color-success: #22c55e;
+  --color-success-dark: #15803d;
+
+  /* Warning */
+  --color-warning-light: #fde68a;
+  --color-warning: #f59e0b;
+  --color-warning-dark: #b45309;
+
+  /* Danger */
+  --color-danger-light: #fca5a5;
+  --color-danger: #ef4444;
+  --color-danger-dark: #b91c1c;
+}

@@ -1,0 +1,5 @@
+@import "./foundations/colors.css";
+@import "./foundations/shadows.css";
+@import "./global.css";
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
